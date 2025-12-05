@@ -2,27 +2,57 @@
 <html>
 <head> 
     <title>The Ultimate Gaydar</title>
+    <link rel="icon" type="image/png" href="https://github.githubassets.com/images/icons/emoji/unicode/1f485.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="buttons.css">
 </head>
     <body> 
-        <a href="/index/">Gaydar</a>
-        <a href="/about/">About</a>
-        <a href="/SECRET???/">Secret</a>
+        <a href="index.html" class="btn">Gaydar</a>
+        <a href="secret.html" class="btn">Secret</a>
+        <a href="about.html" class="btn">About</a>
 
-
+        <div class="info-box2">
         <h1>See how gay someone is</h1>
         <p>Enter the suspect's name</p>
         <p>(hint: a full name gives a more accurate result)</p>
         <img
-        src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Gay_Pride_Flag.svg/1200px-Gay_Pride_Flag.svg.png"alt="Gay Flag">
-
-        <input type="text" id="userInput" onInput="gay()" placeholder="Suspect name: ">
-
+        src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Gay_Pride_Flag.svg/1200px-Gay_Pride_Flag.svg.png"alt="Gay Flag"width="300">
+        </div>
+        <input type="text" id="userInput" oninput="gay()" placeholder="Suspect name: ">
+        <p id="result"></p>
         <script>
             function gay() {
-                let num = Math.floor(Math.random() * 100) + 1;
+                const input = document.getElementById("userInput").value.toLowerCase().trim();
 
-                document.getElementById("result").textContent = "Number: " + num;
+                const hundred = ["luke walsh"];
+                const zero = ["wynn marple", "logan wheatcroft", "john bennett", "john richard bennett", "scott perry", "scott jacob perry"];
+                const fifty = ["marshall gerber"];
+                const twofive = ["timothy chu"]
+
+                let num;
+
+                if(hundred.includes(input)) {
+                    num = 100;
+                }
+                else if(zero.includes(input)) {
+                    num = 0
+                }
+                else if(fifty.includes(input))
+                {
+                    num = 50
+                }
+                else
+                {
+                    num = Math.floor(Math.random() * 100) + 1;
+                }
+                document.getElementById("result").textContent = "Percent Gay-ness: " + num;
             }
         </script>
+        <footer>
+                <p>Awesome Super Duper Footer:</p>
+                <a href="https://en.wikipedia.org/wiki/Pride_Month" target="_blank">PRIIIIIIIDE MONTHHHHHHH</a>
+                <br><br>
+                <a href="mailto:johnrbennett22@gmail.com?subject=BIRD ALARM!!!">Best photo of a birdie (bonus points for penguins) sent to my email gets 3 robux</a>
+        </footer>
     </body>
 </html>
