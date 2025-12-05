@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head> 
+    <title>The Ultimate Gaydar</title>
+</head>
+    <body> 
+        <a href="/index/">Gaydar</a>
+        <a href="/about/">About</a>
+        <a href="/SECRET???/">Secret</a>
+
+
+        <h1>See how gay someone is</h1>
+        <p>Enter the suspect's name</p>
+        <p>(hint: a full name gives a more accurate result)</p>
+        <img
+        src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Gay_Pride_Flag.svg/1200px-Gay_Pride_Flag.svg.png"alt="Gay Flag">
+
+        <input type="text" id="userInput" onInput="gay()" placeholder="Suspect name: ">
+
+        <script>
+            function gay() {
+                let num = Math.floor(Math.random() * 100) + 1;
+
+                document.getElementById("result").textContent = "Number: " + num;
+            }
+        </script>
+    </body>
+</html>
